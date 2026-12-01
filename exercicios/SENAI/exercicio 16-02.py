@@ -1,10 +1,20 @@
+
+# Define uma função chamada registrador
+# Recebe dois parâmetros: nome e setor, ambos do tipo string (str)
 def registrador(nome: str, setor: str):
-    """_summary_
+
+    # Docstring: documentação que explica a finalidade da função
+    """
+    Registra e exibe os dados do colaborador premiado.
 
     Args:
-        nome (str): _description_
-        setor (str): _description_
+        nome (str): Nome do colaborador.
+        setor (str): Setor em que o colaborador trabalha.
     """
-    print(f"O nome do colaborador premiado é: {nome}.E ela(e) faz parte do setor {setor}!")
 
-registrador(nome = "Iara", setor= "Adm")
+    # Exibe o nome do colaborador e o setor ao qual pertence
+    print(f"O nome do colaborador premiado é: {nome}. E ela(e) faz parte do setor {setor}!")
+
+
+# Chama a função passando os argumentos pelo nome (argumentos nomeados)
+registrador(nome="Iara", setor="Adm")
